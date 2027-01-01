@@ -4,49 +4,11 @@ plugins {
     id("org.jetbrains.kotlin.android")
 }
 
-android {compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-}
-
-kotlinOptions {
-    jvmTarget = "17"
-}
+android {
     namespace = "ir.acharehyar"
     compileSdk = 35
 
     defaultConfig {
-        compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-}
-compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-}
-
-kotlinOptions {
-    jvmTarget = "17"
-}
-kotlinOptions {
-    jvmTarget = "17"
-}
-        compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-}
-        compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-}
-
-kotlinOptions {
-    jvmTarget = "17"
-}
-
-kotlinOptions {
-    jvmTarget = "17"
-}
         applicationId = "ir.acharehyar"
         minSdk = 23
         targetSdk = 28
@@ -61,13 +23,5 @@ kotlinOptions {
 
     kotlinOptions {
         jvmTarget = "17"
-        compileOptions {
-    sourceCompatibility = JavaVersion.VERSION_17
-    targetCompatibility = JavaVersion.VERSION_17
-}
-
-kotlinOptions {
-    jvmTarget = "17"
-}
     }
 }
