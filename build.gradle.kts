@@ -1,12 +1,3 @@
-android {
-    // سایر تنظیمات قبلی را نگه دار
-
-    compileOptions {
-        sourceCompatibility = JavaVersion.VERSION_17
-        targetCompatibility = JavaVersion.VERSION_17
-    }
-
-    kotlinOptions {
-        jvmTarget = "17"
-    }
+plugins {
+    // تنظیمات پلاگین در فایل app تعریف شده است
 }
